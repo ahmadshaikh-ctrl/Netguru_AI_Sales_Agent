@@ -1,0 +1,55 @@
+
+# =========================
+# ENVIRONMENT & SECRETS
+# =========================
+.env
+.env.*
+!.env.example
+**/local.php
+**/secrets.php
+**/credentials.php
+
+# =========================
+# DEPENDENCIES
+# =========================
+/vendor/
+/node_modules/
+/frontend-react/node_modules/
+
+# =========================
+# BUILD & CACHE
+# =========================
+/frontend-react/dist/
+/frontend-react/.vite/
+.cache/
+tmp/
+temp/
+
+# =========================
+# LOGS
+# =========================
+*.log
+/logs/
+/storage/logs/
+
+# =========================
+# DATABASE BACKUPS
+# =========================
+*.bak
+*.dump
+*.sql.gz
+/database/private/
+
+# =========================
+# IDE & OPERATING SYSTEM
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# LOCAL PHP CONFIG
+# =========================
+/backend/config/ai-config.php
